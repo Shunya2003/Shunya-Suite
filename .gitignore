@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.DS_Store
+.cache/
+*.egg-info/
+build/
+dist/
+*.onnx
+*.pt
+*.wav
+*.mp3
+*.ogg
+*.flac
