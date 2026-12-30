@@ -19,7 +19,7 @@ Try it free: [Open in Colab](https://colab.research.google.com/github/Shunya2003
 | **`ShunyaWake v1`** | Always-On *"Hey Shunya"* Wake-Word (`99.1%` F1) | 0.17 MB | 3,284× RT | [ShUnYA200/ShunyaWake-v1](https://huggingface.co/ShUnYA200/ShunyaWake-v1) |
 | **`ShunyaFeel v1`** | EN / HI / MR Voice Emotion & Prosody (`73.8%` 6-class) | 1.8 MB | 1,832× RT | [ShUnYA200/ShunyaFeel-v1](https://huggingface.co/ShUnYA200/ShunyaFeel-v1) |
 | **`ShunyaEar v1`** | 50-Class Sound Event Tagger (`71.8%` Top-1 / `91.8%` Top-5) | 3.7 MB | 1,261× RT | [ShUnYA200/ShunyaEar-v1](https://huggingface.co/ShUnYA200/ShunyaEar-v1) |
-| **`ShunyaDiarize v1`** | Speaker Embeddings & Meeting Diarizer (`7.25%` EER) | 5.8 MB | 1,419× RT | [ShUnYA200/ShunyaDiarize-v1](https://huggingface.co/ShUnYA200/ShunyaDiarize-v1) |
+| **`ShunyaDiarize v1`** | Speaker Embeddings & Meeting Diarizer (`3.62%` EER) | 5.8 MB | 1,419× RT | [ShUnYA200/ShunyaDiarize-v1](https://huggingface.co/ShUnYA200/ShunyaDiarize-v1) |
 | **`ShunyaHD v1`** | Audio Super-Resolution (`8→24 kHz`, `-31 dB` LSD) | 5.1 MB | 32.5× RT | [ShUnYA200/ShunyaHD-v1](https://huggingface.co/ShUnYA200/ShunyaHD-v1) |
 | **`ShunyaMatch v1`** | Neural Audio Fingerprinter (`99.6%` clean / `96.8%` @ 5 dB) | 0.54 MB | 2,623× RT | [ShUnYA200/ShunyaMatch-v1](https://huggingface.co/ShUnYA200/ShunyaMatch-v1) |
 
