@@ -20,6 +20,7 @@ Try it free: [Open in Colab](https://colab.research.google.com/github/Shunya2003
 | **`ShunyaFeel v1`** | EN / HI / MR Voice Emotion & Prosody (`73.8%` 6-class) | 1.8 MB | 1,832× RT | [ShUnYA200/ShunyaFeel-v1](https://huggingface.co/ShUnYA200/ShunyaFeel-v1) |
 | **`ShunyaEar v1`** | 50-Class Sound Event Tagger (`71.8%` Top-1 / `91.8%` Top-5) | 3.7 MB | 1,261× RT | [ShUnYA200/ShunyaEar-v1](https://huggingface.co/ShUnYA200/ShunyaEar-v1) |
 | **`ShunyaDiarize v1`** | Speaker Embeddings & Meeting Diarizer (`7.25%` EER) | 5.8 MB | 1,419× RT | [ShUnYA200/ShunyaDiarize-v1](https://huggingface.co/ShUnYA200/ShunyaDiarize-v1) |
+| **`ShunyaHD v1`** | Audio Super-Resolution (`8→24 kHz`, `-31 dB` LSD) | 5.1 MB | 32.5× RT | [ShUnYA200/ShunyaHD-v1](https://huggingface.co/ShUnYA200/ShunyaHD-v1) |
 
 *(Standalone repos if you only want one piece: [Shunya-audio](https://github.com/Shunya2003/Shunya-audio), [Shunya-STT](https://github.com/Shunya2003/Shunya-STT), [Shunya-VAD](https://github.com/Shunya2003/Shunya-VAD).)*
 
