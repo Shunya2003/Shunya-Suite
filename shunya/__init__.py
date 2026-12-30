@@ -5,6 +5,7 @@ from .vad import ShunyaVAD, VADStream
 from .wake import ShunyaWake, WakeStream
 from .feel import ShunyaFeel
 from .ear import ShunyaEar
+from .diarize import ShunyaDiarize
 from .stt import ShunyaSTT
 from .tts import ShunyaTTS
 from .pipeline import ShunyaPipeline
@@ -17,8 +18,9 @@ __all__ = [
     "WakeStream",
     "ShunyaFeel",
     "ShunyaEar",
+    "ShunyaDiarize",
     "ShunyaSTT",
     "ShunyaTTS",
     "ShunyaPipeline",
 ]
-__version__ = "0.4.0"
+__version__ = "0.5.0"
