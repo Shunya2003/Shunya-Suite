@@ -16,6 +16,7 @@ Try it free: [Open in Colab](https://colab.research.google.com/github/Shunya2003
 | **`ShunyaSTT v1`** | EN / HI / MR Speech-to-Text + LID + LM + Punct | 24.1 MB | 67–167× RT | [ShUnYA200/ShunyaSTT-v1](https://huggingface.co/ShUnYA200/ShunyaSTT-v1) |
 | **`ShunyaClean v1`** | Neural Speech Denoiser & Dereverb (`+8.0 dB` @ 0 dB) | 5.6 MB | 145× RT | [ShUnYA200/ShunyaClean-v1](https://huggingface.co/ShUnYA200/ShunyaClean-v1) |
 | **`ShunyaVAD v1`** | Streaming Neural VAD + End-of-Turn (`97.4%` clean) | 0.90 MB | 400–1,990× RT | [ShUnYA200/ShunyaVAD-v1](https://huggingface.co/ShUnYA200/ShunyaVAD-v1) |
+| **`ShunyaWake v1`** | Always-On *"Hey Shunya"* Wake-Word (`99.1%` F1) | 0.17 MB | 3,284× RT | [ShUnYA200/ShunyaWake-v1](https://huggingface.co/ShUnYA200/ShunyaWake-v1) |
 
 *(Standalone repos if you only want one piece: [Shunya-audio](https://github.com/Shunya2003/Shunya-audio), [Shunya-STT](https://github.com/Shunya2003/Shunya-STT), [Shunya-VAD](https://github.com/Shunya2003/Shunya-VAD).)*
 
@@ -71,7 +72,6 @@ tts.save("नमस्ते! आप कैसे हैं?", "reply.wav", lang
 
 ## Coming next
 
-- `ShunyaWake v1` (`<0.5 MB` always-on *"Hey Shunya"* wake-word detector)
 - `ShunyaFeel v1` (`~4 MB` voice emotion & prosody detector)
 - `ShunyaLM v1` (from-scratch EN / HI / MR LLM to connect the full offline Speech-to-Speech assistant)
 
